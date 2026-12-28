@@ -1,1 +1,1 @@
-
+Simple air quality sensing project with ESP32S and MQ-135 sensor. The quality measured as ppm and displayed to 3 LED as red, yellow and green for bad, fair and good. The record displayed to the LEDs instantly. Also, application uses Thingspeak for server side to inform users over network. 
